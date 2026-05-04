@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .highlight {
+      background-color: aqua;
+    }
+  </style>
+</head>
+<body>
+  <p id="text">index クリックすると背景色が変わる</p>
+  <script>
+    document.getElementById("text").addEventListener("click", function() {
+      this.classList.toggle("highlight");
+    });
+
+  </script>
+  
+</body>
+</html>
